@@ -1,0 +1,3 @@
+com\tradeflow\base\BaseTest.class
+com\tradeflow\tests\GoogleTest.class
+com\tradeflow\pages\GooglePage.class
